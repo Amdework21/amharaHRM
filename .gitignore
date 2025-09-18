@@ -1,0 +1,51 @@
+cd D:\Development\amharaHRM
+
+# Create the root .gitignore with all common patterns
+echo # ROOT .gitignore - Common patterns for entire project > .gitignore
+echo. >> .gitignore
+echo # Dependencies >> .gitignore
+echo node_modules/ >> .gitignore
+echo npm-debug.log* >> .gitignore
+echo yarn-debug.log* >> .gitignore
+echo .pnpm-debug.log* >> .gitignore
+echo. >> .gitignore
+
+echo # Environment variables >> .gitignore
+echo .env* >> .gitignore
+echo .env.local >> .gitignore
+echo .env.production >> .gitignore
+echo .env.development >> .gitignore
+echo .env.test >> .gitignore
+echo. >> .gitignore
+
+echo # Build outputs >> .gitignore
+echo dist/ >> .gitignore
+echo build/ >> .gitignore
+echo *.tar.gz >> .gitignore
+echo *.tgz >> .gitignore
+echo *.zip >> .gitignore
+echo. >> .gitignore
+
+echo # OS files >> .gitignore
+echo .DS_Store >> .gitignore
+echo Thumbs.db >> .gitignore
+echo Desktop.ini >> .gitignore
+echo. >> .gitignore
+
+echo # IDE/Editor files >> .gitignore
+echo .vscode/ >> .gitignore
+echo .idea/ >> .gitignore
+echo *.swp >> .gitignore
+echo *.swo >> .gitignore
+echo. >> .gitignore
+
+echo # Runtime and cache >> .gitignore
+echo .cache/ >> .gitignore
+echo .parcel-cache/ >> .gitignore
+echo .turbo/ >> .gitignore
+echo *.log >> .gitignore
+echo logs/ >> .gitignore
+
+# Add to git and commit
+git add .gitignore
+git commit -m "Add comprehensive root .gitignore for common patterns"
